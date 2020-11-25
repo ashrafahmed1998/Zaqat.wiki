@@ -1,1 +1,1 @@
-Welcome to the Zaqat wiki!
+Welcome to the ZaKat wiki!
