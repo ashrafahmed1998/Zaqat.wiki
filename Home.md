@@ -1,6 +1,6 @@
 **Welcome to the Zakat wiki!**
 
-"Zakat" is a platform where people will be able to donate money. Our intention is to provide the correct support and assistance to those who need it, we hope to save them and their future generations.
+"Zakat" is a platform where people will be able to donate money. We intend to provide the money to the correct support and assistance to those who need it, we hope to save them and their future generations.
 
 **Our Mission**
 
