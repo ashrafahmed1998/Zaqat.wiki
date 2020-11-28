@@ -2,6 +2,8 @@
 
 "Zakat" is a platform where people will be able to donate money. We intend to provide the money to the correct support and assistance to those who need it, we hope to save them and their future generations.
 
+There on the platform, will be three user-end. The first user is the admin. From this user-end, the web app will be handled. The second user is the one who will donate the money. And lastly, for the one who will get the donation. There in the web app, there will be different alternatives for donation. One can select where their money will be spent. 
+
 
 *Our Mission*
 
